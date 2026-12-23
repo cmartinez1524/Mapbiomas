@@ -1,0 +1,4 @@
+Estimador,ATT,IC 95% inf,IC 95% sup
+"Emparejado, regla conservadora",-0.0018226679105587296,-0.0029349449733539023,-0.0005776964413310044
+"Emparejado, regla estricta",0.0012860904867942906,0.0002182269706858258,0.00242286874541781
+"Ingenuo (quemado vs no quemado, sin control)",-0.002446784602708671,,

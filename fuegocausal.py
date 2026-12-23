@@ -65,6 +65,8 @@ RESULTADOS = {
 FUEGO_MASK_ACUM = {29, 23, 61, 34, 25}      # cualquier año -> se descarta siempre
 FUEGO_MASK_DIN = {33, 24, 15, 18}           # si persisten 4 años desde Y
 VENTANA_ESTABILIDAD = 4
+FILTRO_COL2 = False                    # True: el filtro de Fuego se replica con las bandas c2_AAAA (Col. 3)
+FILTRO_Y0, FILTRO_Y1 = 1999, 2024      # años de la Col. 2, usada por MapBiomas Fuego Col. 1
 
 
 def usar_coleccion1(anio_ini: int = 2005, anio_fin: int = 2022) -> None:
@@ -105,6 +107,48 @@ def usar_coleccion1(anio_ini: int = 2005, anio_fin: int = 2022) -> None:
     }
 
 
+def usar_coleccion3(mosaico_es_antropico: bool = True) -> None:
+    """Reconfigura el módulo para MapBiomas Chile Cobertura **Colección 3** (1996-2025, 22 clases).
+
+    Cambios de leyenda (ATBD Col. 3, Tabla 8): el bosque es una sola clase (3); silvicultura se abre
+    en conífera (79), latifoliada (80) y área cosechada (83); agricultura en cultivo temporal (19) y
+    perenne (36), más mosaico agropecuario (21); humedal en 16/73/82; roca pasa a 92.
+    El mosaico (21) reúne píxeles con probabilidad agrícola < 0,20: `mosaico_es_antropico=False`
+    lo saca del resultado principal como prueba de sensibilidad.
+
+    El producto Fuego Col. 1 se filtró con la cobertura de la Colección 2, así que la regla simétrica
+    se evalúa sobre las bandas c2_AAAA de la misma muestra (ver `matriz_filtro`), no sobre la Col. 3.
+    """
+    global LULC_Y0, LULC_Y1, ANIOS, COLS_LULC, CLASES, GRUPOS, GRUPO_COD, RESULTADOS, DESTINOS, FILTRO_COL2
+    LULC_Y0, LULC_Y1 = 1996, 2025
+    ANIOS = list(range(LULC_Y0, LULC_Y1 + 1))
+    COLS_LULC = [f"lulc_{y}" for y in ANIOS]
+    CLASES = {0: "Sin dato", 3: "Bosque", 67: "Bosque achaparrado", 16: "Humedal", 73: "Humedal", 82: "Humedal",
+              12: "Pastizal", 63: "Estepa", 66: "Matorral", 15: "Pastura", 19: "Cultivo temporal",
+              36: "Cultivo perenne", 21: "Mosaico agropecuario", 79: "Conífera", 80: "Latifoliada",
+              83: "Área forestal cosechada", 23: "Arena/playa/duna", 61: "Salar", 92: "Superficie rocosa",
+              24: "Infraestructura", 25: "Otra área sin vegetación", 33: "Río, lago u océano",
+              34: "Glaciar", 27: "No observado"}
+    GRUPOS = {"Bosque": {3, 67}, "Matorral": {66}, "Pastizal/estepa": {12, 63}, "Silvicultura": {79, 80, 83}}
+    GRUPO_COD = {g: i + 1 for i, g in enumerate(GRUPOS)}
+    agro = {19, 36} | ({21} if mosaico_es_antropico else set())
+    RESULTADOS = {
+        "Uso antrópico (agro+pastura+infraestructura)": agro | {15, 24},
+        "Infraestructura": {24},
+        "Cultivo perenne (frutales y viñas)": {36},
+        "Agricultura": agro,
+        "Pastura": {15},
+        "Silvicultura": {79, 80, 83},
+        "Degradación a matorral/pastizal": {66, 12, 63},
+    }
+    DESTINOS = {
+        "Mismo grupo basal": None, "Bosque": {3, 67}, "Matorral/pastizal/estepa": {66, 12, 63},
+        "Silvicultura": {79, 80, 83}, "Agricultura": {19, 36, 21}, "Pastura": {15},
+        "Infraestructura": {24}, "Otro": "otro",
+    }
+    FILTRO_COL2 = True
+
+
 # --------------------------------------------------------------------------
 # 2. Utilidades sobre la matriz de coberturas
 # --------------------------------------------------------------------------
@@ -125,7 +169,15 @@ def grupo_de(clases: np.ndarray) -> np.ndarray:
     return out
 
 
-def mascara_fuego(L: np.ndarray, anio: int) -> np.ndarray:
+def matriz_filtro(df: pd.DataFrame) -> tuple[np.ndarray, int, int]:
+    """Matriz de coberturas (y su primer y último año) con que se replica el filtro del producto Fuego."""
+    if FILTRO_COL2:
+        cols = [f"c2_{y}" for y in range(FILTRO_Y0, FILTRO_Y1 + 1)]
+        return df[cols].to_numpy(dtype=np.int16), FILTRO_Y0, FILTRO_Y1
+    return matriz_lulc(df), LULC_Y0, LULC_Y1
+
+
+def mascara_fuego(L: np.ndarray, anio: int, y0: int | None = None, y1: int | None = None) -> np.ndarray:
     """Replica el filtro LULC del producto MapBiomas Fuego Col. 1 para el año `anio`.
 
     True = el producto habría borrado una quema en ese píxel-año.
@@ -133,10 +185,10 @@ def mascara_fuego(L: np.ndarray, anio: int) -> np.ndarray:
     - Clases dinámicas (agua, infraestructura, pastura, agricultura): misma clase
       durante 4 años consecutivos desde `anio` (hacia atrás cerca del final de la serie).
     """
+    y0, y1 = LULC_Y0 if y0 is None else y0, LULC_Y1 if y1 is None else y1
     acum = np.isin(L, list(FUEGO_MASK_ACUM)).any(axis=1)
-    a0 = min(anio, LULC_Y1 - VENTANA_ESTABILIDAD + 1)
-    a0 = max(a0, LULC_Y0)
-    win = L[:, idx(a0): idx(a0) + VENTANA_ESTABILIDAD]
+    a0 = max(min(anio, y1 - VENTANA_ESTABILIDAD + 1), y0)
+    win = L[:, a0 - y0: a0 - y0 + VENTANA_ESTABILIDAD]
     misma = (win == win[:, [0]]).all(axis=1)
     din = misma & np.isin(win[:, 0], list(FUEGO_MASK_DIN))
     return acum | din
@@ -196,15 +248,16 @@ def construir_cohorte(df: pd.DataFrame, L: np.ndarray, g: int, grupo: str,
     cod = GRUPO_COD[grupo]
     gb1 = grupo_de(L[:, idx(g - 1)])
     gb2 = grupo_de(L[:, idx(g - 2)])
-    base = (gb1 == cod) & (gb2 == cod) & ~mascara_fuego(L, g)
+    F, fy0, fy1 = matriz_filtro(df)
+    base = (gb1 == cod) & (gb2 == cod) & ~mascara_fuego(F, g, fy0, fy1)
 
     ff = df["fire_first"].to_numpy()
     fc = df["fire_count"].to_numpy()
     trat = base & (ff == g)
     ctrl = base & (fc == 0)
     if regla_control == "estricta":
-        for a in range(g + 1, min(g + 5, LULC_Y1) + 1):
-            ctrl &= ~mascara_fuego(L, a)
+        for a in range(g + 1, min(g + 5, fy1) + 1):
+            ctrl &= ~mascara_fuego(F, a, fy0, fy1)
     return np.flatnonzero(trat), np.flatnonzero(ctrl)
 
 

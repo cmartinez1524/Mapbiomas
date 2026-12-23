@@ -1,12 +1,16 @@
 # ¿El fuego abre la puerta al cambio de uso del suelo en Chile?
 
-Evaluación causal a nivel de píxel con MapBiomas Chile (Cobertura y Uso del Suelo, Colecciones 1 y 2) y MapBiomas Fuego (Colección 1) en el centro-sur de Chile, 1999–2024.
+Evaluación causal a nivel de píxel con MapBiomas Chile (Cobertura y Uso del Suelo, Colecciones 1 y 2, con contraste en la 3) y MapBiomas Fuego (Colección 1) en el centro-sur de Chile, 1999–2024.
 
 **Respuesta corta: no en general; sí en el bosque nativo.** Con la Colección 2, el efecto promedio sobre el paso a uso antrópico queda entre −0,25 y +0,50 pp (k = 1–3, cohortes 2014–2021). El bosque nativo quemado se convierte más (+0,9 pp; +1,4 pp con la Colección 1; hasta +6,4 pp en las cohortes 2022–2023 sin censura). El impacto dominante es la degradación del bosque nativo (+26–27 pp a los dos años). No hay efecto sobre la infraestructura.
 
 Postulación al **Premio MapBiomas Chile, 1.ª edición — Categoría Análisis Técnico o Científico**.
 
 Autor: Cristóbal Martínez Arochas, Ingeniería Civil en Ciencia de Datos, PUCV.
+
+**Contraste con la Colección 3 (diciembre de 2026).** El promedio sigue siendo casi nulo. En bosque nativo, el efecto de 2014–2021 baja a +0,1 pp (n. s.), y el de las cohortes sin censura 2022–2023 se mantiene positivo (+1,8 pp; +4,7 pp con la Colección 2 en los mismos píxeles). La degradación no se puede medir con la Colección 3, porque su filtro de frecuencia unifica las clases naturales. Detalle en la sección 5.8 del informe.
+
+Para reproducirlo: `extraccion_gee_col3.js` → CSV en `datos/col3/` → notebook 02c → `python robustez.py col3` → `python comparacion_col3.py` → `python diagnostico_bosque_col3.py` → `python figura_col3.py`. `python verificacion_dynamicworld.py` genera el script de Earth Engine para el contraste con Dynamic World y `python analisis_dynamicworld.py` lo analiza. `python prueba_filtro_col3.py` simula el filtro sobre la Colección 2.
 
 ## Pregunta
 
@@ -31,7 +35,7 @@ Es el dato que falta en el debate sobre prohibir el cambio de uso de suelo en te
 | `asignar_regiones.py`, `datos/regiones_zona_estudio.geojson` | Región oficial de cada píxel (límites MapBiomas Chile, nivel político 2). |
 | `robustez.py`, `prep_real.py` | Conversión persistente, destino de las conversiones transitorias, sensibilidad, placebo espacial, región × cobertura. |
 | `muestra_validacion.py`, `validacion_visual/` | Muestra, KML y protocolo para validar visualmente las conversiones de bosque nativo quemado. |
-| `figura_ejemplos.py` | Ejemplos visuales de la muestra: trayectoria anual de cobertura de 16 píxeles (`validacion_visual/ejemplos_trayectorias.png`, Fig. 11 del informe). |
+| `figura_ejemplos.py` | Ejemplos visuales de la muestra: trayectoria anual de cobertura de 16 píxeles (`validacion_visual/ejemplos_trayectorias.png`, Fig. 12 del informe). |
 | `requirements.txt` | Dependencias de Python. |
 | `figuras/`, `resultados/` | Figuras y tablas de la corrida real. |
 | `fuegocausal.py` | Módulo con todo el estimador (reutilizable y documentado). |
@@ -70,14 +74,14 @@ Según el ATBD y el repositorio `mapbiomas/chile-fire`, el filtro LULC borra la 
    - La regla *conservadora* mantiene controles con conversión posterior, que pueden ser incendios ocultos. Da la cota inferior.
    - La regla *estricta* los descarta. Da la cota superior, deliberadamente amplia, porque trata toda conversión estable de los controles como incendio oculto.
 
-En la simulación, el efecto verdadero (6,9 %) queda dentro de las cotas (6,2 %–10,1 %), mientras el contraste ingenuo marca 5,2 % (Anexo A, Fig. 9 del informe).
+En la simulación, el efecto verdadero (6,9 %) queda dentro de las cotas (6,2 %–10,1 %), mientras el contraste ingenuo marca 5,2 % (Anexo A, Fig. 10 del informe).
 
 ## Plan hasta la postulación (cierre prorrogado: viernes 15 de enero de 2027, 23:59)
 
 | Cuándo | Tarea |
 |---|---|
 | Noviembre | Validación visual de la muestra (`validacion_visual/`) y carta del profesor revisor. |
-| Diciembre | Si se publica la Colección 3 de Cobertura: repetir la extracción (`extraccion_gee_col2.js`) y el análisis, que suma un año de seguimiento a las cohortes 2022–2023 y vuelve evaluable el incendio de 2024. |
+| Diciembre | Contraste con la Colección 3 (hecho). |
 | Hasta el 10 de enero | Informe final en PDF, Anexo I firmado y postulación en el formulario oficial. |
 
 ## Validación visual de las conversiones
@@ -90,7 +94,7 @@ Python 3.11 o superior. Dependencias: `pip install -r requirements.txt`. El info
 
 ## Checklist de las bases
 
-- [x] Usa datos de MapBiomas Chile: Cobertura Col. 2 + Fuego Col. 1 (req. 1).
+- [x] Usa datos de MapBiomas Chile: Cobertura Col. 1, 2 y 3 + Fuego Col. 1 (req. 1).
 - [x] Trabajo concluido con resultados verificables (req. 3).
 - [x] En español (req. 5).
 - [x] Código público en GitHub o anexado (req. 8).
@@ -101,7 +105,8 @@ Python 3.11 o superior. Dependencias: `pip install -r requirements.txt`. El info
 ## Limitaciones a declarar
 
 - Fuego parte en 2013, así que no hay historia de quemas anterior.
-- La cobertura llega a 2024: las cohortes recientes tienen menos años de seguimiento.
+- La magnitud de la conversión del bosque nativo depende de la colección.
+- La cobertura llega a 2024 (2025 en la Colección 3): las cohortes recientes tienen menos años de seguimiento.
 - Con resultados absorbentes, los coeficientes pre-incendio son ~0 por construcción. La validez descansa en el balance, la estabilidad previa y la simulación.
 - El bootstrap no re-empareja en cada réplica, una aproximación estándar.
 - Los errores de clasificación de MapBiomas afectan a ambos grupos.

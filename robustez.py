@@ -1,6 +1,7 @@
 """Análisis de robustez sobre los datos reales.
 
 Uso:  python robustez.py        -> Colección 1 (cohortes 2014-2021)
+      python robustez.py col3   -> Colección 3 (cohortes 2014-2021; 2022-2024 aparte); "col3-sin-mosaico" = sin clase 21
       python robustez.py col2   -> Colección 2 (cohortes 2014-2021; 2022-2023 se analizan aparte)
 
 Todas las estimaciones ponderan cada píxel quemado por w_muestral (hectáreas que representa)
@@ -10,8 +11,12 @@ import sys, os
 import numpy as np, pandas as pd
 import fuegocausal as fc
 
-COL2 = len(sys.argv) > 1 and sys.argv[1] == "col2"
-if COL2:
+MODO = sys.argv[1] if len(sys.argv) > 1 else "col1"
+COL2, COL3 = MODO == "col2", MODO.startswith("col3")
+if COL3:                                # "col3-sin-mosaico": sensibilidad sin la clase 21
+    MOSAICO = MODO != "col3-sin-mosaico"
+    exec(open("prep_col3.py").read()); RES = f"resultados_{MODO.replace('-', '_')}/"
+elif COL2:
     exec(open("prep_col2.py").read()); RES = "resultados_col2/"
 else:
     fc.usar_coleccion1(2005, 2022)
@@ -70,7 +75,7 @@ dif = fc.diferencias_por_tratado(df, pares, set(R), k_min=-6, k_max=8)
 res = []
 for kv in [3, 5]:
     r = fc.att_promedio_post(dif, 1, kv, n_boot=300).iloc[0]
-    res.append({"ventana": f"k=1-{kv}", "cohortes": f"2014-{Y1 - kv}", **r[["ATT", "IC_inf", "IC_sup", "n_trat"]].to_dict()})
+    res.append({"ventana": f"k=1-{kv}", "cohortes": f"2014-{min(max(COH), Y1 - kv)}", **r[["ATT", "IC_inf", "IC_sup", "n_trat"]].to_dict()})
 sens = []
 for kn, cal in [(1, 0.2), (3, 0.2), (5, 0.1), (1, 0.05)]:
     p2, _ = fc.panel_apilado(df, cohortes=COH, k_vecinos=kn, caliper_sd=cal, verbose=False)
@@ -93,18 +98,18 @@ out["region_grupo"] = rg = rg[rg.n_trat >= 800].sort_values("ATT", ascending=Fal
 print("\n== Región x cobertura previa (k=1-3, n>=800)\n", rg[["rg", "ATT", "IC_inf", "IC_sup", "n_trat"]].round(4).to_string())
 
 # 6) Colección 2: cohortes 2022-2023, que el filtro de Fuego no alcanza a censurar
-if COL2:
-    p3, _ = fc.panel_apilado(df, cohortes=range(2022, 2024), verbose=False)
-    d3 = fc.diferencias_por_tratado(df, p3, set(R), k_min=-3, k_max=2)
+if COL2 or COL3:
+    p3, _ = fc.panel_apilado(df, cohortes=range(2022, 2025 if COL3 else 2024), verbose=False)
+    d3 = fc.diferencias_por_tratado(df, p3, set(R), k_min=-3, k_max=3 if COL3 else 2)
     filas = []
-    for (c, k), x in d3[d3.k.between(0, 2)].groupby(["cohorte", "k"]):
+    for (c, k), x in d3[d3.k.between(0, 3)].groupby(["cohorte", "k"]):
         att, lo, hi = boot_ponderado(x.rename(columns={"bloque": "b"}))
         filas.append({"cohorte": c, "k": k, "ATT": att, "IC_inf": lo, "IC_sup": hi, "n": len(x)})
     for gr, x in d3[d3.k == 1].groupby("grupo"):
         att, lo, hi = boot_ponderado(x.rename(columns={"bloque": "b"}))
-        filas.append({"cohorte": "2022-2023", "k": 1, "grupo": gr, "ATT": att, "IC_inf": lo, "IC_sup": hi, "n": len(x)})
+        filas.append({"cohorte": "2022-2024" if COL3 else "2022-2023", "k": 1, "grupo": gr, "ATT": att, "IC_inf": lo, "IC_sup": hi, "n": len(x)})
     out["cohortes_recientes"] = pd.DataFrame(filas)
-    print("\n== Cohortes 2022-2023 (sin censura del filtro)\n", out["cohortes_recientes"].round(4).to_string())
+    print("\n== Cohortes desde 2022 (sin censura del filtro)\n", out["cohortes_recientes"].round(4).to_string())
 
 # 7) Placebo espacial: píxeles NUNCA quemados a menos de 1 km de un píxel quemado de la cohorte g
 #    hacen de "tratados"; los controles son píxeles nunca quemados a más de 5 km de cualquier

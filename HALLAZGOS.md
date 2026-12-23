@@ -72,3 +72,20 @@ Una prohibición general de cambio de uso en todo terreno quemado apuntaría a u
 - El efecto se presenta como cotas por la censura del producto Fuego.
 - A 30 m no se ven parcelaciones de baja densidad.
 - Puede quedar confusión no observada (tenencia de la tierra, valor del suelo, planes reguladores).
+
+## Contraste con la Colección 3 (22-12-2026)
+
+Muestra nueva de 252.000 píxeles, con las Colecciones 2 y 3 leídas en los mismos lugares. Bosque nativo, puntos porcentuales:
+
+| Estimación | Colección 2 | Colección 3 |
+|---|---|---|
+| Uso antrópico 2014–2021, k = 1–3, cota inferior | +0,60 (0,20 – 1,01) | +0,13 (−0,03 – 0,31) |
+| Uso antrópico 2014–2021, k = 1–3, cota superior | +0,92 (0,49 – 1,32) | +0,31 (0,10 – 0,50) |
+| Uso antrópico 2022–2023, k = 1 | +4,69 (3,54 – 6,49) | +1,82 (1,15 – 2,68) |
+| Degradación 2014–2021, k = 1–3 | +22,7 (19,3 – 27,1) | +0,1 (no evaluable: filtro de frecuencia) |
+
+- El resultado en bosque nativo se confirma en las cohortes sin censura, con menor magnitud, y no se confirma en 2014–2021.
+- De 166 conversiones de la Colección 2 a k = 3, la Colección 3 confirma 20.
+- El foco de Valparaíso no se confirma; La Araucanía sí en 2022–2023 (+3,4 pp).
+- No hay paso detectable a frutales ni viñas.
+- **Dynamic World (602 píxeles):** el exceso de cultivo o construcción frente a los quemados no convertidos es de +5,6 pp donde ambas colecciones ven conversión y de +3,0 pp donde solo la ve la Colección 2. Hay señal real, pero parcial: el 75 % y el 86 % de esos píxeles siguen dominados por árboles.

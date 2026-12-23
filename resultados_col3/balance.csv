@@ -1,0 +1,12 @@
+covariable,Antes,Después
+northness,0.116,0.048
+n_cambios_pre,0.123,0.063
+eastness,0.129,0.048
+slope,0.14,0.052
+log_dist_road,0.149,0.078
+log_dist_agr,0.219,0.128
+log_dist_urb,0.243,0.102
+log_dist_silv,0.297,0.065
+lon,0.323,0.049
+elev,0.517,0.093
+lat,0.564,0.023

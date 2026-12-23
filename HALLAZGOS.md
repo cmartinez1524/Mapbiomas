@@ -1,6 +1,27 @@
-# Hallazgos: ¿el fuego abre la puerta al cambio de uso del suelo?
+# Hallazgos: el fuego no trae casas, degrada el bosque nativo
 
-**Respuesta corta: no en general; sí en el bosque nativo.**
+**El mayor efecto del fuego es la degradación del bosque nativo. El cambio de uso es nulo en promedio y solo muestra señales en ese mismo bosque.**
+
+## Degradación del bosque nativo
+
+- **Hectáreas (Col. 2, cohortes 2014–2021, k = 3):** +27,4 pp, 32.100 ha (27.500–36.900) de 117.200 ha quemadas. A los siete años (cohortes 2014–2017): +14,0 pp, 12.000 ha (8.900–15.700).
+- **Landsat, 3.500 pares, sin clasificación:** el NBR cae −0,36 (−0,38 – −0,33) al año siguiente y −0,18 a los tres. En las cohortes 2014–2017 queda a los siete años un 14 % de la caída inicial (10–19 %).
+- **El mapa capta daño real:** los píxeles que pasa a matorral o pastizal pierden más NBR y se recuperan más lento.
+- **Verdor no es bosque:** estos índices no distinguen un bosque recuperado de un matorral denso.
+
+| Región | Hectáreas a 3 años | Mapa a 7 años (pp) | Caída del NBR pendiente a 7 años |
+|---|---|---|---|
+| Araucanía | 2.300 | +30,8 | 33 % |
+| Ñuble | 1.600 | +28,7 | 31 % |
+| O'Higgins | 6.700 | +15,5 | 18 % |
+| Biobío | 4.300 | +19,4 | 12 % |
+| Valparaíso | 3.200 | +17,6 | 5 % (n. s.) |
+| Maule | 10.300 | +5,1 | 11 % |
+| Metropolitana | 3.700 | +6,8 | 4 % (n. s.) |
+
+Ambas fuentes coinciden en priorizar la restauración en La Araucanía, Ñuble y O'Higgins.
+
+## Datos del análisis
 
 | | Análisis principal | Replicación |
 |---|---|---|
@@ -63,8 +84,8 @@
 
 Una prohibición general de cambio de uso en todo terreno quemado apuntaría a un efecto que en promedio es nulo. La evidencia respalda dos cosas:
 
-- **Restringir el cambio de uso en bosque nativo quemado**, con prioridad en Valparaíso y La Araucanía y fiscalización en el primer año.
-- **Financiar la restauración del bosque nativo quemado**, que es donde está el daño mayor.
+- **Restringir el cambio de uso en bosque nativo quemado**, con prioridad en La Araucanía y fiscalización en el primer año.
+- **Financiar la restauración del bosque nativo quemado**, que es donde está el daño mayor, partiendo por La Araucanía, Ñuble y O'Higgins.
 
 ## Limitaciones
 

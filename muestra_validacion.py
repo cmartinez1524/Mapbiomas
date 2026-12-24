@@ -6,6 +6,7 @@ mapa clasifica como uso antrópico tres años después del incendio (k = 3), má
 comparación de bosque quemado que NO aparece convertido, y escribe:
   validacion_visual/muestra_validacion.csv   planilla para completar
   validacion_visual/muestra_validacion.kml   puntos para Google Earth Pro (imágenes históricas)
+  validacion_visual/estratos.csv             superficie que representa cada grupo y región
 """
 import numpy as np, pandas as pd
 import fuegocausal as fc
@@ -18,6 +19,10 @@ R = list(fc.RESULTADOS[list(fc.RESULTADOS)[0]])
 t = pares[["i_trat", "cohorte"]].drop_duplicates()
 i, g = t.i_trat.to_numpy(), t.cohorte.to_numpy()
 conv = np.isin(L[i, g + 3 - fc.LULC_Y0], R)
+
+# superficie que representa cada estrato (grupo x región): la usa validacion_visual/calcular_precision.py para ponderar
+est = pd.DataFrame({"tipo": np.where(conv, "convertido", "no convertido"), "region": df.region.to_numpy()[i], "ha": df.w_muestral.to_numpy()[i]})
+est.groupby(["tipo", "region"]).ha.agg(pixeles="size", ha="sum").round(1).reset_index().to_csv("validacion_visual/estratos.csv", index=False)
 
 rng = np.random.default_rng(SEMILLA)
 def tomar(mask, n, tipo):

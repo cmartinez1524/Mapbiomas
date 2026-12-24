@@ -8,3 +8,5 @@ shapely>=2.0
 nbformat>=5.9
 nbconvert>=7.9
 earthengine-api>=0.1.390
+openpyxl>=3.1
+python-docx>=1.1

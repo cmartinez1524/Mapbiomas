@@ -1,0 +1,9 @@
+píxeles donde aplica 0.628 | píxeles con algún año cambiado de grupo 0.164
+Original | bosque -> antrópico: k1-3 0.94 (0.44,1.78) k2 0.73 k7 0.27 n 10208.0
+Original | bosque -> degradación: k1-3 26.58 (22.99,30.10) k2 26.66 k7 13.96 n 10208.0
+Filtro, mismos pares | bosque -> antrópico: k1-3 0.94 (0.44,1.78) k2 0.73 k7 0.27 n 10208.0
+Filtro, mismos pares | bosque -> degradación: k1-3 3.06 (2.53,3.70) k2 3.24 k7 1.48 n 10208.0
+Filtro, reemparejado | bosque -> antrópico: k1-3 1.03 (0.56,1.54) k2 0.79 k7 0.45 n 9823.0
+Filtro, reemparejado | bosque -> degradación: k1-3 3.00 (2.42,3.65) k2 3.20 k7 1.66 n 9823.0
+Original todas antrópico -0.25 -0.43 -0.08
+Filtro reemp. todas antrópico -0.28 -0.45 -0.07

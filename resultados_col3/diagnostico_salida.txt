@@ -1,0 +1,50 @@
+                                           analisis   ATT  IC_inf  IC_sup        n  bloques
+0                          Col3, regla conservadora  0.13   -0.03    0.31  13524.0    490.0
+1           Col2 mismos píxeles, regla conservadora  0.60    0.20    1.01  13524.0    490.0
+2                              Col3, regla estricta  0.31    0.10    0.50  13524.0    490.0
+3               Col2 mismos píxeles, regla estricta  0.92    0.49    1.32  13524.0    490.0
+4                      Col3, 3 vecinos, caliper 0.2  0.21    0.04    0.38  13524.0    490.0
+5                     Col3, 1 vecinos, caliper 0.05  0.13   -0.03    0.31  13507.0    490.0
+6                       Col3, cohortes (2022,), k=1  2.78    1.17    5.11   1225.0    107.0
+7        Col2 mismos píxeles, cohortes (2022,), k=1  5.71    3.10    9.63   1225.0    107.0
+8                       Col3, cohortes (2022,), k=2  2.72    0.92    5.17   1225.0    107.0
+9                       Col3, cohortes (2023,), k=1  1.58    0.89    2.36   4161.0    183.0
+10       Col2 mismos píxeles, cohortes (2023,), k=1  4.44    2.99    5.98   4161.0    183.0
+11                      Col3, cohortes (2023,), k=2  1.39    0.70    2.14   4161.0    183.0
+12                      Col3, cohortes (2024,), k=1  1.55    0.00    5.10    786.0     37.0
+13                 Col3, cohortes (2022, 2023), k=1  1.82    1.15    2.68   5386.0    246.0
+14  Col2 mismos píxeles, cohortes (2022, 2023), k=1  4.69    3.54    6.49   5386.0    246.0
+15                 Col3, cohortes (2022, 2023), k=2  1.66    1.00    2.58   5386.0    246.0
+16   Placebo espacial Col3, cohortes 2022-2023, k=1  0.17   -0.29    0.72   1170.0    242.0
+{'eastness': 0.06, 'elev': 0.05, 'lat': 0.015, 'log_dist_agr': 0.183, 'log_dist_road': 0.091, 'log_dist_silv': 0.107, 'log_dist_urb': 0.128, 'lon': 0.046, 'n_cambios_pre': 0.094, 'northness': 0.079, 'slope': 0.044}
+            periodo            desenlace         region     ATT  IC_inf  IC_sup  n_trat  n_bloques
+0  2014-2021, k=1-3                 Col3      Araucanía  0.0084 -0.0006  0.0180    1500         92
+1  2014-2021, k=1-3                 Col3         Biobío  0.0010 -0.0041  0.0075    1031         93
+2  2014-2021, k=1-3                 Col3          Maule  0.0000 -0.0017  0.0020    1512        105
+3  2014-2021, k=1-3                 Col3  Metropolitana  0.0000  0.0000  0.0000    2499         52
+4  2014-2021, k=1-3                 Col3      O'Higgins  0.0003  0.0000  0.0009    2619         67
+5  2014-2021, k=1-3                 Col3     Valparaíso  0.0015 -0.0064  0.0113    3204         54
+6  2014-2021, k=1-3                 Col3          Ñuble -0.0003 -0.0071  0.0066    1159         58
+0  2014-2021, k=1-3  Col2 mismos píxeles      Araucanía  0.0084 -0.0052  0.0234    1500         92
+1  2014-2021, k=1-3  Col2 mismos píxeles         Biobío -0.0076 -0.0191  0.0040    1031         93
+2  2014-2021, k=1-3  Col2 mismos píxeles          Maule  0.0032 -0.0020  0.0108    1512        105
+3  2014-2021, k=1-3  Col2 mismos píxeles  Metropolitana  0.0056 -0.0003  0.0101    2499         52
+4  2014-2021, k=1-3  Col2 mismos píxeles      O'Higgins  0.0088 -0.0008  0.0199    2619         67
+5  2014-2021, k=1-3  Col2 mismos píxeles     Valparaíso  0.0240  0.0130  0.0398    3204         54
+6  2014-2021, k=1-3  Col2 mismos píxeles          Ñuble  0.0100 -0.0155  0.0334    1159         58
+0    2022-2023, k=1                 Col3      Araucanía  0.0341  0.0144  0.0529    1723         81
+1    2022-2023, k=1                 Col3         Biobío  0.0105  0.0028  0.0195    1738         89
+2    2022-2023, k=1                 Col3          Maule  0.0160  0.0000  0.0455     246         22
+5    2022-2023, k=1                 Col3     Valparaíso  0.0000  0.0000  0.0000     240         15
+6    2022-2023, k=1                 Col3          Ñuble  0.0221  0.0080  0.0393    1125         34
+0    2022-2023, k=1  Col2 mismos píxeles      Araucanía  0.0576  0.0259  0.0921    1723         81
+1    2022-2023, k=1  Col2 mismos píxeles         Biobío  0.0430  0.0264  0.0627    1738         89
+2    2022-2023, k=1  Col2 mismos píxeles          Maule  0.0405 -0.0003  0.1001     246         22
+5    2022-2023, k=1  Col2 mismos píxeles     Valparaíso  0.0293  0.0000  0.0440     240         15
+6    2022-2023, k=1  Col2 mismos píxeles          Ñuble  0.0568  0.0196  0.0950    1125         34
+bosque Col3 que era bosque en Col2 en g-1 0.597
+Col3 convertido  False  True 
+Col2 convertido              
+False             7894     14
+True               146     20
+clase Col3 en k=3 de los convertidos en Col2: {'Bosque': 0.87, 'Cultivo perenne': 0.05, 'Pastura': 0.03, 'Cultivo temporal': 0.03, 'Área forestal cosechada': 0.01, 'Latifoliada': 0.01, 'Mosaico agropecuario': 0.01}

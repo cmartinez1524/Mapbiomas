@@ -8,3 +8,6 @@ informe/*.jpg
 # Anexo I (datos personales): se entrega solo en el formulario
 informe/Anexo_I_*
 informe/build_anexo.js
+# carpeta de entrega (copias) y dependencias de Node
+ENTREGA_FINAL/
+node_modules/

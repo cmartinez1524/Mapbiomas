@@ -1,0 +1,283 @@
+cifra,donde,fuente,coincide
+251.680 píxeles,"Informe (2), HALLAZGOS.md",datos/col2 (filas de la muestra),sí
+83.944 quemados y 167.736 controles,Informe,datos/col2,sí
+204.182 píxeles,"Informe, README.md, HALLAZGOS.md",datos/muestra_mapbiomas_col1.csv,sí
+66.582 quemados y 137.600 controles,Informe,datos/muestra_mapbiomas_col1.csv,sí
+172 ventanas,"Informe, HALLAZGOS.md",datos/extraccion_meta.json,sí
+252.000 píxeles,"Informe, HALLAZGOS.md",datos/col3 (filas de la muestra),sí
+(84.000 quemados entre 2014 y 2024 y 168.000 controles),Informe,datos/col3,sí
+Se emparejaron 57.167 de los,Informe,resultados_auditoria/col2_sin_cohorte.csv,sí
+representan 709.891 ha,Informe,col2_sin_cohorte.csv,sí
+709.891 ha (Col. 2),Informe,col2_sin_cohorte.csv,sí
+"57.167 (cohortes 2014–2021), 709.891 ha",HALLAZGOS.md,col2_sin_cohorte.csv,sí
+~710.000 ha,Informe (2),col2_sin_cohorte.csv,sí
+más de 57.000 píxeles quemados,Informe,col2_sin_cohorte.csv,sí
+"diferencias estandarizadas de hasta 0,54",Informe,resultados_col2/balance.csv,sí
+"(máximo 0,099; Figura 1)",Informe,resultados_col2/balance.csv,sí
+"(máximo 0,099; antes, hasta 0,54)",HALLAZGOS.md,resultados_col2/balance.csv,sí
+"un balance máximo después del emparejamiento de 0,073 (0,45 antes)",Informe,resultados/balance.csv,sí
+"queda una diferencia de 0,12 en la distancia a agricultura (cohortes 2014–2021) y de 0,21 en la distancia a plantaciones",Informe,col2_controles_lejanos.csv,sí
+"llegan a 0,12 (2014–2021) y 0,21 (2022–2023)",HALLAZGOS.md,col2_controles_lejanos.csv,sí
+"sube +25,7 pp al año siguiente, +26,7 pp a los dos años y +27,4 pp a los tres",Informe,resultados_col2/event_study_todos.csv,sí
+32.100 ha degradadas (IC 95 %: 27.500–36.900) de las 117.200 ha de bosque nativo quemadas,Informe,resultados_col2/hectareas_degradadas.csv,sí
+"+27,4 pp, 32.100 ha (27.500–36.900) de 117.200 ha quemadas",HALLAZGOS.md,resultados_col2/hectareas_degradadas.csv,sí
+32.000 ha (IC 95 %: 27.500–36.900) de las 117.000 ha de bosque nativo quemadas entre,Informe,resultados_col2/hectareas_degradadas.csv,sí
+32.000 ha de bosque nativo (IC 95 %: 27.500–36.900; +27 pp),README.md,resultados_col2/hectareas_degradadas.csv,sí
+32.000 ha (27.500–36.900) en los incendios de 2014–2021,Informe (2),resultados_col2/hectareas_degradadas.csv,sí
+unas 32.000 ha en los incendios de 2014–2021,Informe,resultados_col2/hectareas_degradadas.csv,sí
+unas 32.000 ha degradadas a los tres años,Informe,resultados_col2/hectareas_degradadas.csv,sí
+tiene 27 puntos porcentuales más,Informe,resultados_col2/hectareas_degradadas.csv,sí
++27 pp más de probabilidad,Informe,resultados_col2/hectareas_degradadas.csv,sí
++27 pp a los tres años,Informe,resultados_col2/hectareas_degradadas.csv,sí
++27 pp a matorral o pastizal a los tres años,Informe,resultados_col2/hectareas_degradadas.csv,sí
+"el 33,8 % del bosque quemado y el 6,4 % de sus controles",Informe,col2_degradacion.csv,sí
+"el efecto es de +24,0 pp (28.200 ha)",Informe,col2_degradacion.csv,sí
+"un 15 % de los controles, que no se quemaron, aparece como silvicultura",Informe,col2_degradacion.csv,sí
+"sube a +32,7 pp, pero la base baja a 73.300 ha: son 24.000 ha (20.100–27.800)",Informe,col2_bosque_estable.csv,sí
+"+32,7 pp, 24.000 ha (20.100–27.800) de 73.300 ha",HALLAZGOS.md,col2_bosque_estable.csv,sí
+"como plantación, son 24.000 ha",Informe,col2_bosque_estable.csv,sí
+o 24.000 ha si se cuenta solo el bosque,"Informe, README.md",col2_bosque_estable.csv,sí
+"da +2,7 pp al año siguiente (1,2–4,3) y +2,0 pp a los tres años (-0,1–4,0)",Informe,col2_degradacion.csv,sí
+unos 2 puntos menor,Informe,col2_degradacion.csv,sí
+hasta unos 2 pp,"Informe, HALLAZGOS.md",col2_degradacion.csv,sí
+"(2014–2017; 86.100 ha) el efecto es de +14,0 pp, unas 12.000 ha (8.900–15.700)",Informe,resultados_col2/hectareas_degradadas.csv,sí
+"+14,0 pp, 12.000 ha (8.900–15.700). El tamaño",HALLAZGOS.md,resultados_col2/hectareas_degradadas.csv,sí
+el 70 % de esa superficie se quemó en 2017,Informe,col2_sin_cohorte.csv,sí
+"Sin 2017 el efecto a siete años es de +27,3 pp y sin 2015 baja a +9,1 pp",Informe,col2_sin_cohorte.csv,sí
+"+27,3 pp sin 2017 y +9,1 pp sin 2015",HALLAZGOS.md,col2_sin_cohorte.csv,sí
+"Sin los incendios de 2015 el efecto es de +9,1 pp y sin los de 2017, de +27,3 pp",Informe,col2_sin_cohorte.csv,sí
+"+14 pp, pero esa cifra va de 9 a 27 pp",Informe,col2_sin_cohorte.csv,sí
+"+14 pp, con un rango de 9 a 27 según","Informe, README.md",col2_sin_cohorte.csv,sí
++14 pp en promedio y va de 9 a 27 pp,Informe,col2_sin_cohorte.csv,sí
+"La Araucanía depende de los incendios de 2015 (sin ellos, el efecto a siete años baja de 30,8 a 7,0 pp)",Informe,col2_prioridad.csv,sí
+en más del 85 % de los sorteos,Informe,col2_prioridad.csv,sí
+"a los siete el efecto es de solo +5,1 pp",Informe,resultados_col2/hectareas_degradadas.csv,sí
+(entre 24 y 34 puntos,Informe,mínimo y máximo de todas las pruebas de la auditoría,sí
+ninguna prueba lo baja de 24 pp,HALLAZGOS.md,mínimo de todas las pruebas de la auditoría,sí
+"Araucanía | 2.300 (800–4.200) | +30,8 (10,2–49,4) | 45 % / 81 % | 33 % (13–51)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| Araucanía | 2.300 | +30,8 | 45 % / 81 % | 33 %",HALLAZGOS.md,las mismas tres tablas,sí
+"Ñuble | 1.600 (800–2.500) | +28,7 (12,2–48,4) | 35 % / 63 % | 31 % (16–42)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| Ñuble | 1.600 | +28,7 | 35 % / 63 % | 31 %",HALLAZGOS.md,las mismas tres tablas,sí
+"Biobío | 4.300 (3.200–5.600) | +19,4 (12,5–27,4) | 37 % / 64 % | 12 % (3–23)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| Biobío | 4.300 | +19,4 | 37 % / 64 % | 12 %",HALLAZGOS.md,las mismas tres tablas,sí
+"Valparaíso | 3.200 (2.400–4.200) | +17,6 (11,8–25,1) | 59 % / 79 % | 5 % (-3–14)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| Valparaíso | 3.200 | +17,6 | 59 % / 79 % | 5 % (n. s.)",HALLAZGOS.md,las mismas tres tablas,sí
+"O'Higgins | 6.700 (5.700–7.900) | +15,5 (10,2–21,1) | 74 % / 87 % | 18 % (11–26)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| O'Higgins | 6.700 | +15,5 | 74 % / 87 % | 18 %",HALLAZGOS.md,las mismas tres tablas,sí
+"Metropolitana | 3.700 (2.800–4.700) | +6,8 (1,4–14,7) | 67 % / 75 % | 4 % (-6–9)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| Metropolitana | 3.700 | +6,8 | 67 % / 75 % | 4 % (n. s.)",HALLAZGOS.md,las mismas tres tablas,sí
+"Maule | 10.300 (7.100–14.300) | +5,1 (1,2–10,6) | 44 % / 52 % | 11 % (4–18)",Informe,"hectareas_degradadas.csv, col2_destinos_region.csv, verdor_recuperacion.csv",sí
+"| Maule | 10.300 | +5,1 | 44 % / 52 % | 11 %",HALLAZGOS.md,las mismas tres tablas,sí
+solo el 44 % del bosque quemado vuelve a figurar como bosque y un 40 % aparece como plantación (52 % y 37 % en los controles),Informe,col2_destinos_region.csv,sí
+un 40 % de lo quemado figura después como plantación,Informe,col2_destinos_region.csv,sí
+un 40 % de lo quemado figura como plantación,HALLAZGOS.md,col2_destinos_region.csv,sí
+Verificar: 40 % figura como plantación,Informe (2),col2_destinos_region.csv,sí
+"el 25,8 % de lo quemado figura como plantación o uso antrópico, una cifra del mismo tipo que las que se citan en el debate, pero en los controles sin quemar es el 23,2 %",Informe,col2_destinos_region.csv,sí
+"un 26 % del bosque quemado figura como plantación o uso antrópico, pero también un 23 % del que no se quemó",Informe,col2_destinos_region.csv,sí
+"el 26 % del bosque quemado figura como plantación o uso antrópico, y el 23 % del no quemado también",Informe,col2_destinos_region.csv,sí
+"la mayor diferencia previa es de -0,014",Informe,resultados_col2/verdor_efectos.csv,sí
+"cae -0,36 (IC 95 %: -0,38–-0,33) y el NDVI, -0,22. A los tres años las caídas siguen en -0,17 y -0,11",Informe,resultados_col2/verdor_efectos.csv,sí
+"el NBR cae -0,36 (-0,38–-0,33) al año siguiente y -0,17 a los tres",HALLAZGOS.md,resultados_col2/verdor_efectos.csv,sí
+un 14 % de la caída inicial del NBR (10–19 %) y un 19 % de la del NDVI (14–24 %),Informe,resultados_col2/verdor_recuperacion.csv,sí
+un 14 % de la caída inicial (10–19 %),HALLAZGOS.md,resultados_col2/verdor_recuperacion.csv,sí
+un 14 % de la caída inicial,"Informe (2), HALLAZGOS.md",resultados_col2/verdor_recuperacion.csv,sí
+"más lento (-0,09 a los siete años) que los quemados que siguen figurando como bosque (-0,04)",Informe,resultados_col2/verdor_efectos.csv,sí
+La Araucanía (33 %; 13–51 %) y Ñuble (31 %; 16–42 %) y un 18 % en O'Higgins (11–26 %),Informe,resultados_col2/verdor_recuperacion.csv,sí
+"el NDVI conserva una diferencia pequeña (-0,03)",Informe,resultados_col2/verdor_recuperacion.csv,sí
+"El efecto total a siete años, de -0,055, es de -0,096 sin los incendios de 2017 y de -0,036 sin los de 2015",Informe,landsat_pruebas.csv,sí
+3.500 de los pares ya emparejados,Informe,datos/col2/pares_verdor.csv,sí
+"Landsat, 3.500 pares",HALLAZGOS.md,datos/col2/pares_verdor.csv,sí
+5.470 píxeles distintos,Informe,datos/col2/pares_verdor.csv,sí
+"(entre -0,34 y -0,10 pp)",Informe,resultados_col2/event_study_principal.csv,sí
+"sube +0,37 pp (IC 95 %: 0,19–0,56)",Informe,resultados_col2/event_study_principal.csv,sí
+"(-0,30 pp en k = 2 y -0,68 pp en k = 5)",Informe,resultados_col2/event_study_principal.csv,sí
+hasta cerca de +1 pp hacia el cuarto y quinto año,Informe,resultados_col2/event_study_principal.csv,sí
+"Media -0,22 pp",Informe,resultados_col2/event_study_principal.csv,sí
+"(media -0,22 pp en k = -6 a -3)",HALLAZGOS.md,resultados_col2/event_study_principal.csv,sí
+"(cota inferior) | -0,25 (-0,42–-0,07) | +1,20 (0,50–1,82)",Informe,resumen_att.csv (Col. 2 y Col. 1),sí
+"(cota superior) | +0,50 (0,36–0,67) | +2,08 (1,44–2,66)",Informe,resumen_att.csv (Col. 2 y Col. 1),sí
+"Uso antrópico, cota inferior | -0,25 (-0,42–-0,07) | +1,20 (0,50–1,82)",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+"Uso antrópico, cota superior | +0,50 (0,36–0,67) | +2,08 (1,44–2,66)",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+"mismo grupo | -0,11 | +3,09",Informe,resumen_att.csv (Col. 2 y Col. 1),sí
+"Comparación ingenua | -0,11 | +3,09",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+"exagera el efecto (3,09 pp, por sobre ambas cotas)",Informe,resumen_att.csv (Col. 2 y Col. 1),sí
+"exagera con la Col. 1 (3,09 pp",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+"dentro de las cotas (-0,11 pp)",Informe,resumen_att.csv (Col. 2 y Col. 1),sí
+"dentro de las cotas (-0,11)",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+(cota inferior–superior) | -1.749–3.523 ha | 7.274–12.612 ha,Informe,resumen_att.csv por la superficie emparejada,sí
+Hectáreas atribuibles | -1.749 a +3.523 ha | 7.274 a 12.612 ha,HALLAZGOS.md,resumen_att.csv por la superficie emparejada,sí
+(-1.700 a +3.500 ha en las cohortes 2014–2021),Informe,resumen_att.csv por la superficie emparejada,sí
+entre -1.700 y +3.500 ha,Informe,resumen_att.csv por la superficie emparejada,sí
+"entre -0,25 y +0,50 pp","Informe (2), README.md",resumen_att.csv (Col. 2 y Col. 1),sí
+"entre -0,25 y +0,50 de cada 100",Informe (2),resumen_att.csv (Col. 2 y Col. 1),sí
+"(cotas -0,25 a +0,50 pp)",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+"la cota inferior es -0,47 pp (-0,64–-0,29)",Informe,resultados_col2/robustez_resumenes.csv,sí
+"(cohortes 2014–2019) | -0,47 pp (-0,64–-0,29)",Informe,resultados_col2/robustez_resumenes.csv,sí
+"k = 1–5 | -0,47 (-0,64–-0,29) | +0,82 (0,07–1,52)",HALLAZGOS.md,robustez_resumenes.csv,sí
+"(-0,12 pp; -0,28–0,06) y al excluir la cohorte 2017 (-0,11 pp; -0,43–0,25)",Informe,"col2_ajuste_sesgo.csv, col2_sin_cohorte.csv",sí
+"nulo o levemente negativo (≤ 0,1 pp)",Informe,resultados_col2/event_study_todos.csv,sí
+"sin efecto relevante (≤ 0,3 pp)",Informe,resultados_col2/event_study_todos.csv,sí
+"ningún píxel quemado y un 0,06 % de los controles",Informe,col2_sensibilidad.csv,sí
+"(+0,43 pp el año del incendio)",Informe,resultados_col2/event_study_todos.csv,sí
+"cae 4,5 pp a los dos años y 5,1 pp a los tres",Informe,resultados_col2/event_study_todos.csv,sí
+"+0,94 pp (IC 95 %: 0,44–1,78) de probabilidad de pasar",Informe,heterogeneidad_grupo.csv,sí
+"Desde bosque nativo | +0,94 (0,44–1,78) | +1,36 (0,71–2,15)",HALLAZGOS.md,heterogeneidad_grupo.csv,sí
+"el efecto es +0,48 pp (0,20–0,77; Figura 7)",Informe,resultados_col2/robustez_persistente.csv,sí
+"desde k = 2) | +0,48 pp (0,20–0,77)",Informe,resultados_col2/robustez_persistente.csv,sí
+"sin efecto (-0,02 pp)",Informe,heterogeneidad_grupo.csv,sí
+"desaparece (-0,02 pp)",Informe,heterogeneidad_grupo.csv,sí
+"Matorral: -1,23 pp (-1,55–-0,93)",Informe,heterogeneidad_grupo.csv,sí
+"Pastizal y estepa: -1,6 pp",Informe,heterogeneidad_grupo.csv,sí
+"Desde plantación | -0,02 (n. s.) | +1,93 (0,73–3,23)",HALLAZGOS.md,heterogeneidad_grupo.csv,sí
+"ver placebo) | -1,23 (-1,55–-0,93) | -0,12 (n. s.)",HALLAZGOS.md,heterogeneidad_grupo.csv,sí
+"Valparaíso (+0,51 pp) y La Araucanía (+0,18 pp) son positivos pero no",Informe,heterogeneidad_region.csv,sí
+"Región Metropolitana (-0,61 pp) y O'Higgins (-0,93 pp)",Informe,heterogeneidad_region.csv,sí
+"Valparaíso · bosque nativo | +3,2 | 1,3–6,3 | 0,16 | 2.240",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Araucanía · bosque nativo | +1,3 | 0,2–2,8 | 0,36 | 1.118",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"O'Higgins · bosque nativo | +0,9 | 0,2–1,8 | 0,41 | 1.866",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Maule · bosque nativo | +0,7 | -0,4–2,4 | 1,00 | 1.460",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Araucanía · plantación | +0,6 | 0,1–1,3 | 0,40 | 3.309",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Metropolitana · bosque nativo | +0,4 | -0,1–0,9 | 1,00 | 1.884",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Biobío · bosque nativo | +0,4 | -0,05–0,83 | 0,89 | 897",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Metropolitana · matorral | -0,8 | -1,2–-0,5 | < 0,001 | 8.324",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"O'Higgins · matorral | -1,8 | -2,3–-1,3 | < 0,001 | 5.274",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"Valparaíso (+3,2 pp), La Araucanía (+1,3 pp) y O'Higgins (+0,9 pp)",Informe,"robustez_region_grupo.csv, col2_multiples.csv",sí
+"se probaron 17 combinaciones y, con Holm, sus valores p son 0,16, 0,36 y 0,41; con Benjamini-Hochberg solo Valparaíso queda en el límite (0,049)",Informe,col2_multiples.csv,sí
+"las 17 combinaciones probadas, de las que",Informe,col2_multiples.csv,sí
+"las 17 combinaciones probadas (p de Holm de 0,16 y 0,36)",HALLAZGOS.md,col2_multiples.csv,sí
+"Valparaíso · bosque nativo | +3,2 (1,3–6,3) | +1,8 (0,5–3,1)",HALLAZGOS.md,robustez_region_grupo.csv,sí
+"Araucanía · bosque nativo | +1,3 (0,2–2,8) | +6,3 (3,5–10,0)",HALLAZGOS.md,robustez_region_grupo.csv,sí
+"La Araucanía (+6,3 y +1,3 pp) y Valparaíso (+1,8 y +3,2 pp)",Informe,robustez_region_grupo.csv,sí
+"Especificación del informe | 27,4 (23,6–31,2) | 14,0 (10,2–17,7) | 0,94 (0,47–1,55) | 6,4 (4,6–8,4) | -0,25 (-0,41–-0,08)",Informe,col2_sin_cohorte.csv,sí
+"bloques de 5 km | 24,3–30,5 | 10,6–17,3 | 0,49–1,39 | 4,8–8,0 | -0,42–-0,08",Informe,col2_inferencia.csv,sí
+"bloques de 10 km | 24,0–30,8 | 9,8–18,1 | 0,47–1,41 | 4,4–8,4 | -0,45–-0,04",Informe,col2_inferencia.csv,sí
+"bloques de 20 km | 22,8–32,0 | 8,7–19,2 | 0,41–1,47 | 4,1–8,7 | -0,49–0,00",Informe,col2_inferencia.csv,sí
+"bloques de 50 km | 21,2–33,6 | 7,0–20,9 | 0,22–1,66 | 3,6–9,2 | -0,50–0,01",Informe,col2_inferencia.csv,sí
+"Sin la cohorte 2017 | 33,6 (26,9–40,6) | 27,3 (20,3–35,8) | 1,45 (0,46–2,64) | — | -0,11 (-0,43–0,25)",Informe,col2_sin_cohorte.csv,sí
+"Rango al quitar cada cohorte | 25,5 a 33,6 | 9,1 a 27,3 | 0,56 a 1,45 | 6,2 a 6,9 | -0,34 a -0,11",Informe,col2_sin_cohorte.csv,sí
+"Controles a más de 1 km de una quema | 27,2 (23,1–31,2) | 13,8 (9,9–17,7) | 1,16 (0,68–1,77) | 6,0 (4,2–8,1) | -0,17 (-0,32–0,00)",Informe,col2_controles_lejanos.csv,sí
+"Controles a más de 2 km | 27,2 (23,2–31,2) | 14,5 (10,8–18,3) | 1,04 (0,58–1,61) | 5,9 (3,9–8,1) | -0,36 (-0,54–-0,19)",Informe,col2_controles_lejanos.csv,sí
+"Controles a más de 5 km | 27,0 (22,9–31,1) | 13,4 (9,6–17,2) | 0,84 (0,33–1,44) | 6,6 (4,8–8,6) | -0,67 (-0,85–-0,47)",Informe,col2_controles_lejanos.csv,sí
+"Corrección de sesgo residual | 27,1 (23,4–30,8) | 13,1 (9,4–16,8) | 0,99 (0,53–1,63) | 6,4 (4,6–8,4) | -0,12 (-0,28–0,06)",Informe,col2_ajuste_sesgo.csv,sí
+"Bosque en los 10 años previos | 27,8 (22,7–33,6) | 12,8 (8,3–18,1) | 0,99 (0,35–1,95) | 5,4 (3,7–7,8) | —",Informe,col2_bosque_estable.csv,sí
+"Γ de Rosenbaum que anula el resultado | 7,2 | 2,5 | 1,6 | 5,7",Informe,col2_sensibilidad.csv,sí
+"E-value (del límite del IC) | 10,1 (8,6) | 4,5 (3,5) | 3,3 (2,3) | 14,3 (9,4)",Informe,col2_sensibilidad.csv,sí
+"21,2–33,6 pp con bloques de 50 km, es decir, entre 24.900 y 39.400 ha",Informe,col2_inferencia.csv,sí
+"re-emparejamiento, 21,2–33,6 pp",HALLAZGOS.md,col2_inferencia.csv,sí
+multiplicar por unas 7 las chances,Informe,col2_sensibilidad.csv,sí
+"multiplicara por 1,6 las chances","Informe, HALLAZGOS.md",col2_sensibilidad.csv,sí
+"sin la cohorte 2021 el efecto baja a +0,56 pp",Informe,col2_sin_cohorte.csv,sí
+"un factor de 5,7 con la Colección 2 y de 3,2 con la 3",Informe,"col2_sensibilidad.csv, col3_sensibilidad.csv",sí
+Entre 11 y 51 % de los controles está a menos de 1 a 5 km,Informe,datos/col2 (coordenadas),sí
+"(de -0,25 a -0,67 pp la cota inferior con 5 km)",Informe,col2_controles_lejanos.csv,sí
+"1 vecino, caliper 0,2 (especificación base) | -0,25 pp (-0,43–-0,08)",Informe,resultados_col2/robustez_sensibilidad.csv,sí
+"3 vecinos, caliper 0,2 | -0,27 pp (-0,42–-0,12)",Informe,resultados_col2/robustez_sensibilidad.csv,sí
+"5 vecinos, caliper 0,1 | -0,28 pp (-0,41–-0,13)",Informe,resultados_col2/robustez_sensibilidad.csv,sí
+"1 vecino, caliper 0,05 | -0,25 pp (-0,43–-0,08)",Informe,resultados_col2/robustez_sensibilidad.csv,sí
+"(-0,25 a -0,28 pp)",HALLAZGOS.md,resultados_col2/robustez_sensibilidad.csv,sí
+"todas las coberturas (13.147 píxeles) | -0,86 pp (-1,20–-0,57)",Informe,robustez_placebo.csv,sí
+"Placebo espacial · bosque nativo | +0,08 pp (-0,43–0,62)",Informe,robustez_placebo.csv,sí
+"Placebo espacial · matorral | -1,34 pp (-1,98–-0,73)",Informe,robustez_placebo.csv,sí
+"Placebo espacial · plantación | -0,54 pp (-0,94–-0,13)",Informe,robustez_placebo.csv,sí
+"es nulo (+0,08 pp): los bosques",Informe,robustez_placebo.csv,sí
+"el efecto de +0,94 pp se deba",Informe,heterogeneidad_grupo.csv,sí
+"el placebo (-1,34 pp) es tan negativo como el efecto estimado (-1,23 pp)",Informe,robustez_placebo.csv,sí
+"con el promedio (-0,86 pp)",Informe,robustez_placebo.csv,sí
+"nulo en el promedio (+0,47 pp; -0,11–1,14) y en el bosque nativo (+0,27 pp; -0,24–0,84), y positivo en las plantaciones (+1,74 pp)",Informe,robustez_placebo.csv,sí
+"es nulo (+0,08 pp; -0,43–0,62)",HALLAZGOS.md,robustez_placebo.csv,sí
+"En matorral es -1,34 pp (-1,98–-0,73), igual que el efecto estimado (-1,23)",HALLAZGOS.md,robustez_placebo.csv,sí
+"En el promedio, -0,86 pp. Con la Col. 1: promedio +0,47 (n. s.), bosque +0,27 (n. s.), plantación +1,74",HALLAZGOS.md,robustez_placebo.csv,sí
+"2022 · k = 1 | +2,1 | 0,8–3,8 | 5.192",Informe,resultados_col2/robustez_cohortes_recientes.csv,sí
+"2022 · k = 2 | +3,1 | 1,3–5,3 | 5.192",Informe,resultados_col2/robustez_cohortes_recientes.csv,sí
+"2023 · k = 1 | +1,4 | 0,9–1,9 | 16.472",Informe,resultados_col2/robustez_cohortes_recientes.csv,sí
+"2022–2023 · bosque nativo · k = 1 | +6,4 | 4,6–8,6 | 2.948",Informe,resultados_col2/robustez_cohortes_recientes.csv,sí
+"2022–2023 · plantación · k = 1 | +0,7 | 0,3–1,2 | 14.469",Informe,resultados_col2/robustez_cohortes_recientes.csv,sí
+"2022–2023 · matorral · k = 1 | +0,8 | -0,1–2,1 | 4.156",Informe,resultados_col2/robustez_cohortes_recientes.csv,sí
+"(+6,4 pp, frente a +0,9 pp en las cohortes censuradas)",Informe,"resultados_col2/robustez_cohortes_recientes.csv, heterogeneidad_grupo.csv",sí
+"+2,1 pp (2022) y +1,4 pp (2023); desde bosque nativo +6,4 pp (4,6–8,6), plantación +0,7, matorral +0,8 (n. s.)",HALLAZGOS.md,resultados_col2/robustez_cohortes_recientes.csv,sí
+"+9,7 pp en La Araucanía, +9,2 en Ñuble y +5,0 en Biobío, y los tres resisten la corrección por comparaciones múltiples (p de Holm de 0,015 o menos)",Informe,col2_focos_recientes.csv,sí
+"masiva del bosque nativo (+25,6 y +26,7 pp a los dos años; +15,9 y +14,0 pp a los siete)",Informe,event_study_todos.csv (Col. 1 y 2),sí
+"(k = 2) | +26,7 (23,2–30,0) | +25,6 (21,2–29,1)",HALLAZGOS.md,event_study_todos.csv (Col. 1 y 2),sí
+"(k = 7) | +14,0 | +15,9",HALLAZGOS.md,event_study_todos.csv (Col. 1 y 2),sí
+"(+1,4 pp con la Colección 1 y +0,9 pp con la 2, con intervalos",Informe,heterogeneidad_grupo.csv,sí
+"de la Colección 1 (+1,2 a +2,1 pp), que proviene sobre todo de las plantaciones (+1,9 pp) y de La Araucanía (+9,3 pp, con +11,8 pp en plantaciones",Informe,"resumen_att, heterogeneidad_*, robustez_region_grupo (Col. 1)",sí
+"es positivo (+1,2 a +2,1 pp)",HALLAZGOS.md,resumen_att.csv (Col. 2 y Col. 1),sí
+la mitad (49 %),Informe,resultados/robustez_destino_k4.csv,sí
+el 49 % de esos píxeles vuelve,HALLAZGOS.md,resultados/robustez_destino_k4.csv,sí
+el 63 % de esos píxeles sigue,Informe,resultados_col2/robustez_destino_k4.csv,sí
+el 63 % sigue en agricultura,HALLAZGOS.md,resultados_col2/robustez_destino_k4.csv,sí
+"Región de La Araucanía | +0,18 (n. s.) | +9,3 (6,3–12,1)",HALLAZGOS.md,heterogeneidad_region.csv,sí
+"Región del Biobío | -0,15 (n. s.) | +2,2 (0,9–3,7)",HALLAZGOS.md,heterogeneidad_region.csv,sí
+"(+9,3 pp en Col. 1, n. s. en Col. 2)",HALLAZGOS.md,heterogeneidad_region.csv,sí
+se emparejaron 54.682 de los,Informe,resultados/event_study_principal.csv,sí
+"| 54.682 (cohortes 2014–2021), 606.729 ha",HALLAZGOS.md,resultados/event_study_principal.csv,sí
+"+0,91 pp el año del incendio, +1,77 pp al año siguiente y +1,27 pp a los dos años",Informe,resultados/event_study_principal.csv,sí
+"fue +1,20 pp (IC 95 %: 0,50–1,82) con la regla conservadora y +2,08 pp (1,44–2,66) con la estricta",Informe,resumen_att.csv (Col. 2 y Col. 1),sí
+"(cohortes 2014–2017), +0,82 pp (0,07–1,52)",Informe,resultados/robustez_resumenes.csv,sí
+"bosque nativo +1,36 pp (0,71–2,15), plantaciones +1,93 pp (0,73–3,23)",Informe,heterogeneidad_grupo.csv,sí
+"La Araucanía +9,3 pp y Biobío +2,2 pp",Informe,heterogeneidad_region.csv,sí
+"da entre +1,09 y +1,27 pp",Informe,resultados/robustez_sensibilidad.csv,sí
+"desde k = 1) es +0,55 pp (0,12–0,91)",Informe,resultados/robustez_persistente.csv,sí
+"k = 1–3 (cota inferior) | +0,60 (0,20–1,01) | +0,13 (-0,03–0,31)",Informe,resultados_col3/bosque_solidez.csv,sí
+"k = 1–3, cota inferior | +0,60 (0,20–1,01) | +0,13 (-0,03–0,31)",HALLAZGOS.md,resultados_col3/bosque_solidez.csv,sí
+"k = 1–3 (cota superior) | +0,92 (0,49–1,32) | +0,31 (0,10–0,50)",Informe,resultados_col3/bosque_solidez.csv,sí
+"k = 1–3, cota superior | +0,92 (0,49–1,32) | +0,31 (0,10–0,50)",HALLAZGOS.md,resultados_col3/bosque_solidez.csv,sí
+"k = 1 (sin censura) | +4,69 (3,54–6,49) | +1,82 (1,15–2,68)",Informe,resultados_col3/bosque_solidez.csv,sí
+"2022–2023, k = 1 | +4,69 (3,54–6,49) | +1,82 (1,15–2,68)",HALLAZGOS.md,resultados_col3/bosque_solidez.csv,sí
+"Placebo espacial, 2022–2023, k = 1 | — | +0,17 (-0,29–0,72)",Informe,resultados_col3/bosque_solidez.csv,sí
+"Degradación, 2014–2021, k = 1–3 | +22,7 (19,3–27,1) | +0,1 (-0,1–0,2)",Informe,resultados_col3/comparacion_col2_col3.csv,sí
+"Degradación 2014–2021, k = 1–3 | +22,7 (19,3–27,1) | +0,1 (no",HALLAZGOS.md,resultados_col3/comparacion_col2_col3.csv,sí
+13.524 tratados emparejados (2014–2021) y 5.386 (2022–2023),Informe,resultados_col3/bosque_solidez.csv,sí
+"según la Colección 2 | Colección 2 | +0,94 (0,44–1,78) | +6,4 (4,6–8,6) | 10.208 / 2.948",Informe,"heterogeneidad_grupo.csv, resultados_col2/robustez_cohortes_recientes.csv",sí
+"según la Colección 3 | Colección 2 | +0,60 (0,20–1,01) | +4,7 (3,5–6,5) | 13.524 / 5.386",Informe,resultados_col3/bosque_solidez.csv,sí
+"según la Colección 3 | Colección 3 | +0,13 (-0,03–0,31) | +1,8 (1,2–2,7) | 13.524 / 5.386",Informe,resultados_col3/bosque_solidez.csv,sí
+"+4,7 en lugar de +6,4 pp en 2022–2023 y +0,60 en lugar de +0,94 pp en 2014–2021",Informe,resultados_col3/bosque_solidez.csv,sí
+"(+0,60 y +4,69) difieren de las principales (+0,94 y +6,4)",HALLAZGOS.md,resultados_col3/bosque_solidez.csv,sí
+solo el 60 % de esos píxeles,"Informe, HALLAZGOS.md",resultados_col3/diagnostico_salida.txt,sí
+"un desbalance de hasta 0,18 desviaciones",Informe,resultados_col3/diagnostico_salida.txt,sí
+"(cotas -0,18 y +0,13 pp)",Informe,resultados_col3/resumen_att.csv,sí
+"(+1,8 pp al año siguiente y +1,7 pp a los dos años)",Informe,resultados_col3/bosque_solidez.csv,sí
+"La Araucanía (+3,4 pp), Ñuble (+2,2 pp) y Biobío (+1,1 pp), también con la corrección por comparaciones múltiples (p de Holm de 0,001, 0,047 y 0,045)",Informe,col3_focos_recientes.csv,sí
+"La Araucanía sí en 2022–2023 (+3,4 pp)",HALLAZGOS.md,col3_focos_recientes.csv,sí
+"el efecto en el bosque nativo baja a +0,13 pp",Informe,resultados_col3/bosque_solidez.csv,sí
+"desaparece (+0,15 pp; -0,64–1,13)",Informe,resultados_col3/bosque_region.csv,sí
+De los 166 píxeles quemados que ambas colecciones,Informe,resultados_col3/acuerdo_conversion_bosque_k3.csv,sí
+la Colección 3 confirma 20,"Informe, HALLAZGOS.md",resultados_col3/acuerdo_conversion_bosque_k3.csv,sí
+De 166 conversiones de la Colección 2,HALLAZGOS.md,resultados_col3/acuerdo_conversion_bosque_k3.csv,sí
+"cae de 26,6 a 3,1 pp, mientras que el efecto sobre el uso antrópico no cambia (0,94 pp)",Informe,resultados_col3/prueba_filtro_salida.txt,sí
+"cultivo perenne: -0,02 pp en k = 1–3 y -0,01 pp en k = 4–6",Informe,resultados_col3/destino_agricola_bosque.csv,sí
+entre 1.129 píxeles quemados,Informe,resultados_col3/incendio_2024.csv,sí
+"Convertido en ambas colecciones (101) | -28,4 | +8,5 | +5,6 (3,8–7,2) | 75 %",Informe,resultados_col3/dynamicworld_*.csv,sí
+"Convertido solo en la Colección 2 (205) | -22,8 | +5,9 | +3,0 (1,9–4,1) | 86 %",Informe,resultados_col3/dynamicworld_*.csv,sí
+"No convertido en ninguna (280) | -15,9 | +2,8 | referencia | 84 %",Informe,resultados_col3/dynamicworld_*.csv,sí
+se revisaron 602 píxeles,Informe,resultados_col3/dynamicworld_*.csv,sí
+Dynamic World (602 píxeles),HALLAZGOS.md,resultados_col3/dynamicworld_*.csv,sí
+Se omiten los 16 píxeles,Informe,resultados_col3/dynamicworld_*.csv,sí
+solo un 4 a 5 % de los convertidos,Informe,resultados_col3/dynamicworld_*.csv,sí
+"es de +5,6 pp donde ambas colecciones ven conversión y de +3,0 pp donde solo la ve la Colección 2. Hay señal real, pero parcial: el 75 % y el 86 %",HALLAZGOS.md,resultados_col3/dynamicworld_*.csv,sí
+"con bloques de 50 km, el efecto al año siguiente queda entre 0,8 y 2,8 pp",Informe,col3_inferencia.csv,sí
+"varía entre +0,06 y +0,25 pp",Informe,"col3_controles_lejanos.csv, col3_ajuste_sesgo.csv",sí
+"57.177 píxeles quemados elegibles (99,98 %)",Informe,02b_analisis_causal_col2.ipynb,sí
+de los 54.689 píxeles quemados elegibles,Informe,02_analisis_causal.ipynb,sí
+606.729 ha representadas,Informe,02_analisis_causal.ipynb,sí
+"(NBR de 0,57 en ambos)",Informe,resultados_col2/verdor_salida.txt,sí
+(84 % del total),Informe,resultados_col2/degradacion_celdas.csv,sí
+"se convierte entre 1,8 y 6,4 puntos más al año siguiente",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"es de +6,4 pp con la Colección 2 y de +1,8 pp con la 3; en los de 2014–2021 es de +0,9 pp con la Colección 2, +1,4 pp con la 1",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"+6,4 pp con la Colección 2 y +1,8 pp con la 3","Informe, README.md","robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"+0,9 pp con la Colección 2 y +1,4 pp con la 1",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"no lo confirma (+0,1 pp, no significativo)",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"varía entre +1,8 y +6,4 pp",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"entre +1,8 y +6,4 pp el primer año",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"+0,9 a +1,4 pp con dos colecciones",Informe,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"la señal es frágil (+0,9 pp",README.md,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"+0,1 pp (n. s.), y el de las cohortes sin censura 2022–2023 se mantiene positivo (+1,8 pp; +4,7 pp con la Colección 2 en los mismos píxeles). Esa cifra difiere de los +6,4 pp",README.md,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"(+0,9 / +1,4 pp con las Colecciones 2 y 1)",HALLAZGOS.md,"robustez_cohortes_recientes, bosque_solidez, heterogeneidad_grupo",sí
+"(8,9 frente a 6,4 pp)",Informe,validacion_simulada/resultados/resumen_att.csv,sí
+"fue 6,4 pp. El estimador emparejado lo acotó entre 5,7 y 8,9 pp, mientras el contraste ingenuo marcó 4,8 pp",Informe,validacion_simulada/resultados/resumen_att.csv,sí
+"Con k = 1–5 ocurre lo mismo: 6,9 pp verdaderos, cotas de 6,1 y 10,7 pp, y 5,2 pp el ingenuo",Informe,validacion_simulada/resultados/resumen_att_k1a5.csv,sí
+"el efecto verdadero (6,4 %) queda dentro de las cotas (5,7 %–8,9 %), mientras el contraste ingenuo marca 4,8 %",README.md,validacion_simulada/resultados/resumen_att.csv,sí
+De los 102 píxeles de la muestra,Informe,validacion_visual/clave_muestra.csv,sí
+48 siguen en uso antrópico en 2024 y 38 vuelven a aparecer como bosque nativo,Informe,validacion_visual/clave_muestra.csv,sí
+muestra aleatoria de 146 píxeles,Informe,validacion_visual/clave_muestra.csv,sí
+sorteó 146 píxeles de bosque nativo quemado: 102 que el mapa da como convertidos a uso antrópico tres años después y 44 que no,README.md,validacion_visual/clave_muestra.csv,sí
